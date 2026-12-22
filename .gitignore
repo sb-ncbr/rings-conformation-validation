@@ -5,9 +5,9 @@
 *.csv
 *.cif
 *.html
-*.json
 *.ccp4
 *.log
 *.zip
 *.png
 __pycache__/
+cache/
