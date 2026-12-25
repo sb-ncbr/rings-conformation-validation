@@ -1,0 +1,107 @@
+{
+    "0E": {
+        "theta1": -23.92,
+        "theta2": -23.60,
+        "theta3": null
+    },
+    "0T1": {
+        "theta1": -13.25,
+        "theta2": -32.12,
+        "theta3": null
+    },
+    "0T4": {
+        "theta1": -32.48,
+        "theta2": -12.78,
+        "theta3": null
+    },
+    "1E": {
+        "theta1": 0.03,
+        "theta2": 38.76,
+        "theta3": null
+    },
+    "1T0": {
+        "theta1": 12.78,
+        "theta2": 32.48,
+        "theta3": null
+    },
+    "1T2": {
+        "theta1": -13.23,
+        "theta2": 41.20,
+        "theta3": null
+    },
+    "2E": {
+        "theta1": 24.82,
+        "theta2": -39.32,
+        "theta3": null
+    },
+    "2T1": {
+        "theta1": 13.42,
+        "theta2": -41.07,
+        "theta3": null
+    },
+    "2T3": {
+        "theta1": 33.98,
+        "theta2": -33.98,
+        "theta3": null
+    },
+    "3E": {
+        "theta1": -39.75,
+        "theta2": 24.43,
+        "theta3": null
+    },
+    "3T2": {
+        "theta1": -34.20,
+        "theta2": 34.20,
+        "theta3": null
+    },
+    "3T4": {
+        "theta1": -41.20,
+        "theta2": 13.23,
+        "theta3": null
+    },
+    "4E": {
+        "theta1": 38.68,
+        "theta2": 0.12,
+        "theta3": null
+    },
+    "4T0": {
+        "theta1": 32.12,
+        "theta2": 13.25,
+        "theta3": null
+    },
+    "4T3": {
+        "theta1": 41.07,
+        "theta2": -13.42,
+        "theta3": null
+    },
+    "E0": {
+        "theta1": 23.60,
+        "theta2": 23.92,
+        "theta3": null
+    },
+    "E1": {
+        "theta1": -0.12,
+        "theta2": -38.68,
+        "theta3": null
+    },
+    "E2": {
+        "theta1": -24.43,
+        "theta2": 39.75,
+        "theta3": null
+    },
+    "E3": {
+        "theta1": 39.32,
+        "theta2": -24.82,
+        "theta3": null
+    },
+    "E4": {
+        "theta1": -38.76,
+        "theta2": -0.03,
+        "theta3": null
+    },
+    "P": {
+        "theta1": 0.00,
+        "theta2": 0.00,
+        "theta3": null
+    }
+}
